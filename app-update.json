@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
+  "versionCode": 39,
   "versionName": "0.10.0",
   "apkUrl": "https://tomsutherland-rhodes.github.io/Fathom-updates/FATHOM.apk",
-  "sha256": "b6eace559216a219151f645f23b5e54538b21de64e40fd0ba3eace491a31dee7",
-  "notes": "FATHOM build 38 - reliable Android status-bar spacing (Xiaomi/HyperOS)"
+  "sha256": "7c153c02a1709b4c4f28b1616ef207e104936bfb28316cdf7f0d5475eb29cf7d",
+  "notes": "FATHOM build 39 - start a crew"
 }
