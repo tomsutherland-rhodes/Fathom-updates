@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
+  "versionCode": 32,
   "versionName": "0.10.0",
   "apkUrl": "https://tomsutherland-rhodes.github.io/Fathom-updates/FATHOM.apk",
-  "sha256": "3ca2b14d6879ee865206301f8e1f81a3ae12ef797dd95a2ea0717df9f9a1c09a",
-  "notes": "FATHOM build 31 - public HTTPS feed over GitHub Pages"
+  "sha256": "9e283835a635be8735efbb997ef34f45610797ccdd39478f2323a37786c49ad1",
+  "notes": "FATHOM build 32 - friends, profiles, search and share links"
 }
