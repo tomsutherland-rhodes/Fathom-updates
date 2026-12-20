@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
+  "versionCode": 31,
   "versionName": "0.10.0",
   "apkUrl": "https://tomsutherland-rhodes.github.io/Fathom-updates/FATHOM.apk",
-  "sha256": "7586503D9B9AC5363A30046B179029E402E844FB2A3D5C1E1374F13B5B234320",
-  "notes": "FATHOM build 30 - real-account DMs and verified Android sideload OTA"
+  "sha256": "3ca2b14d6879ee865206301f8e1f81a3ae12ef797dd95a2ea0717df9f9a1c09a",
+  "notes": "FATHOM build 31 - public HTTPS feed over GitHub Pages"
 }
