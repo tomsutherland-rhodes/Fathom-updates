@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
+  "versionCode": 38,
   "versionName": "0.10.0",
   "apkUrl": "https://tomsutherland-rhodes.github.io/Fathom-updates/FATHOM.apk",
-  "sha256": "a1d956bd5ab865ad17be7d33777c30ca313b7636838b8c2303e3a6fef6906bf7",
-  "notes": "FATHOM build 37 - in-app profile deletion"
+  "sha256": "b6eace559216a219151f645f23b5e54538b21de64e40fd0ba3eace491a31dee7",
+  "notes": "FATHOM build 38 - reliable Android status-bar spacing (Xiaomi/HyperOS)"
 }
