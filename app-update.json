@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
+  "versionCode": 41,
   "versionName": "0.10.0",
   "apkUrl": "https://tomsutherland-rhodes.github.io/Fathom-updates/FATHOM.apk",
-  "sha256": "51646568409905a7811d6a52780b10702f3177cfd20992e50602d75c5004e90e",
-  "notes": "FATHOM build 40 - start a crew"
+  "sha256": "d6d6b7a74b4da30940aae57ff125399864085199e3d14b50128024ca9f662623",
+  "notes": "FATHOM build 41 - start a crew from Feed"
 }
