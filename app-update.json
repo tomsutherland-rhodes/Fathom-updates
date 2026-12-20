@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
+  "versionCode": 35,
   "versionName": "0.10.0",
   "apkUrl": "https://tomsutherland-rhodes.github.io/Fathom-updates/FATHOM.apk",
-  "sha256": "47b84a019e950c8173ad34244744f574c357c75a58e10757eed5660aad6a0a3b",
-  "notes": "FATHOM build 33 - friends, profiles, search and share links (QA clean)"
+  "sha256": "095c5479ed77c7ff2f1688120a2ce42bbb377871a9507e562274bb0ec7f1a45e",
+  "notes": "FATHOM build 35 - in-app QR scanner, PWA scanning fallback, App Links"
 }
