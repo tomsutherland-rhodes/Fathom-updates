@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
+  "versionCode": 43,
   "versionName": "0.10.0",
   "apkUrl": "https://tomsutherland-rhodes.github.io/Fathom-updates/FATHOM.apk",
-  "sha256": "be3306efa7b67f813be9cd89b37a59dd4d3c8334342e9c13ee591fab05edcd6c",
-  "notes": "FATHOM build 42 - Diving in loading screen"
+  "sha256": "2487bec27b4bad64ff0c97ebdb900268b82f60118b46175b1320a5136996b6a1",
+  "notes": "FATHOM build 43 - automatic update check and install banner"
 }
